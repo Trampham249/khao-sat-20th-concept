@@ -10,7 +10,7 @@ window.SURVEY = {
   subtitle: "O'Star & Swing · 20th Anniversary concept",
   intro:
     "Bạn sẽ xem lần lượt từng hương vị, chấm điểm mức độ yêu thích (thang 9) và cho biết đã từng ăn sản phẩm chưa. Cuối mỗi phần, chọn 5 vị bạn muốn mua thử nhất. Mất khoảng 5–7 phút.",
-  submitUrl: https://script.google.com/macros/s/AKfycbwuVyxmo8-mTEuVn-qwq3Gsxo0EZ0pu5Dh37Cgu8B4f7FMvb-BqhONjOJlbvqzv4RvXGA/exec,
+  submitUrl: "https://script.google.com/macros/s/AKfycbwuVyxmo8-mTEuVn-qwq3Gsxo0EZ0pu5Dh37Cgu8B4f7FMvb-BqhONjOJlbvqzv4RvXGA/exec",
   thankYou: "Cảm ơn bạn đã tham gia khảo sát!",
 
   /* Thông tin người trả lời (không có trong bảng câu hỏi gốc – có thể xoá/sửa). */

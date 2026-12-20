@@ -2,6 +2,12 @@
 (function () {
   "use strict";
   var S = window.SURVEY;
+  if (!S) {
+    document.getElementById("app").textContent =
+      "Không tải được nội dung khảo sát: file config.js đang bị lỗi cú pháp (thường do thiếu dấu ngoặc kép \" hoặc dấu phẩy). Hãy kiểm tra lại lần sửa gần nhất.";
+    document.getElementById("nav").style.display = "none";
+    return;
+  }
   var KEY = "srv_" + S.id;
   var QKEY = KEY + "_queue";
   var app = document.getElementById("app");
